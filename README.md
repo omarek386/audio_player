@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=220&section=header&text=Audio%20Player&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20Audio%20Player%20with%20Lottie%20Animations%20%26%20Responsive%20UI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Audio Player Header Banner" />
+<img src="assets/banner.svg" width="100%" alt="Audio Player Header Banner" />
 
 <br />
 
@@ -211,6 +211,6 @@ audio_player/
 </p>
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer" width="100%" alt="Audio Player Footer Banner" />
+<img src="assets/footer.svg" width="100%" alt="Audio Player Footer Banner" />
 
 </div>
